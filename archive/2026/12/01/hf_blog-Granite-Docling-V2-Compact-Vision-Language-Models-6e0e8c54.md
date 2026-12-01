@@ -15,7 +15,7 @@ item_id: 6e0e8c54675029a6
 
 [Enterprise Article](https://huggingface.co/blog)
 
-  [Upvote 26](https://huggingface.co/login?next=%2Fblog%2Fibm-granite%2Fgranite-docling-v2-compact-vision-language-models) 
+  [Upvote 27](https://huggingface.co/login?next=%2Fblog%2Fibm-granite%2Fgranite-docling-v2-compact-vision-language-models) 
 
 ![Ahmed Nassar's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/1673940984052-63c64fdd77caf00391006211.jpeg) 
 
