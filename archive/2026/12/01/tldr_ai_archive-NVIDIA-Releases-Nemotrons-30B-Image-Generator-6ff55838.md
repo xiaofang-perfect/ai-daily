@@ -4,7 +4,7 @@ source: TLDR AI · 2026-11-30
 url: https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B?utm_source=tldrai
 date: 2026-12-01
 published_at: 2026-11-30T12:00:00+00:00
-tag: 工具开源
+tag: 产品发布
 item_id: 6ff558385bdb560a
 ---
 [Paper • 2611.31358 • Published  •  58](https://huggingface.co/papers/2611.31358) 

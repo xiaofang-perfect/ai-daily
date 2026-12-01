@@ -4,7 +4,7 @@ source: Hacker News
 url: https://cirg.org/statements/1/
 date: 2026-12-01
 published_at: 2026-11-30T22:55:32+00:00
-tag: 行业动态
+tag: 论文研究
 item_id: 4e8bfc3f7948e023
 ---
 # Initial Assessment of Anthropic’s Findings on Lattice Cryptography
