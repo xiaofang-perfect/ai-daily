@@ -4,7 +4,7 @@ source: OpenAI
 url: https://openai.com/index/expanding-our-salesforce-partnership
 date: 2026-12-02
 published_at: 2026-12-02T01:05:00+00:00
-tag: 产品发布
+tag: 行业动态
 item_id: 6c8a18e0911f3252
 ---
 # OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots
