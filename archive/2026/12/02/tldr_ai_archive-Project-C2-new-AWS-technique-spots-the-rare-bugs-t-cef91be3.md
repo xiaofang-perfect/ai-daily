@@ -4,7 +4,7 @@ source: TLDR AI · 2026-12-01
 url: https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss?utm_source=tldrai
 date: 2026-12-02
 published_at: 2026-12-01T12:00:00+00:00
-tag: 行业动态
+tag: 产品发布
 item_id: cef91be3e16b0842
 ---
 ## Key takeaways
