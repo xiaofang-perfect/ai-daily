@@ -4,7 +4,7 @@ source: TLDR AI · 2026-12-10
 url: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data?utm_source=tldrai
 date: 2026-12-11
 published_at: 2026-12-10T12:00:00+00:00
-tag: 行业动态
+tag: 论文研究
 item_id: b068fb706be5c3a4
 ---
 > Astronomers have found thousands of planets around other stars, but only a few dozen bodies with a size greater than 500 kilometers have been discovered in our solar system beyond Neptune. This November, a new candidate turned up in public telescope archives. It was found in parallel by a team of scientists at MIT and by Nolan Koblischke, a PhD student in astrophysics at the University of Toronto who studies galaxies. Until recently, Koblischke had never searched for a dwarf planet. Below, he describes how he found one.

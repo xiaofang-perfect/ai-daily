@@ -13,4 +13,4 @@ Today we’re releasing our V9 image models. Nuanced. Detailed. Thoughtful. V9 c
 
 [20:19 · 2026年12月9日](https://x.com/midjourney/status/2130759354194518145)
 
-[184.4万浏览](https://x.com/midjourney/status/2130759354194518145)
+[189.5万浏览](https://x.com/midjourney/status/2130759354194518145)
