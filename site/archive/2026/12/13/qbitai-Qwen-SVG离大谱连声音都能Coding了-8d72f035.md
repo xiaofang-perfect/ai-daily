@@ -4,7 +4,7 @@ source: 量子位
 url: https://www.qbitai.com/2026/12/516721.html
 date: 2026-12-13
 published_at: 2026-12-12T06:51:10+00:00
-tag: 产品发布
+tag: 论文研究
 item_id: 8d72f03573e892d1
 ---
 # Qwen-SVG离大谱，连声音都能Coding了

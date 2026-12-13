@@ -3,7 +3,7 @@ title: "hindsightai/hindsight"
 source: GitHub Trending
 url: https://github.com/hindsightai/hindsight
 date: 2026-12-13
-published_at: 2026-12-13T16:25:17.705732+00:00
+published_at: 2026-12-13T17:05:59.562672+00:00
 tag: 工具开源
 item_id: eafff0ca8a74b64b
 ---
