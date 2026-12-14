@@ -4,7 +4,7 @@ source: TLDR AI · 2026-12-14
 url: https://www.fermionresearch.com/research/phonon-nano/?utm_source=tldrai
 date: 2026-12-14
 published_at: 2026-12-14T12:00:00+00:00
-tag: 产品发布
+tag: 工具开源
 item_id: 3084247503b03855
 ---
 Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. One minute of CD-quality audio takes more space than the entire model. On the seven public English test sets of the Open ASR Leaderboard it averages 14.59 % word error rate (WER) with cased, punctuated output. That beats Whisper-tiny.en (15.85 %), Moonshine-tiny (15.87 %) and Cactus Whistle (16.01 %), models nine, six and two times its size.

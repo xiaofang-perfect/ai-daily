@@ -4,7 +4,7 @@ source: TLDR AI · 2026-12-14
 url: https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent?utm_source=tldrai
 date: 2026-12-14
 published_at: 2026-12-14T12:00:00+00:00
-tag: 论文研究
+tag: 行业动态
 item_id: f9873facfcc089fe
 ---
 # The Superpowers plugin is probably making your AI coding agent worse

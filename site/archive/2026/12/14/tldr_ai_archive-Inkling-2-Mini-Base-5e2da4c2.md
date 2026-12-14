@@ -66,4 +66,4 @@ Inkling 2 Mini Base is meant for fine-tuning and research experiments rather tha
 - **Hugging Face:** Download the weights under an Apache 2.0 license on [Hugging Face](https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base).
 - **Tinker:** Sample completions or run LoRA fine-tuning on [Tinker](https://thinkingmachines.ai/tinker/)—see the [Tinker docs](https://tinker-docs.thinkingmachines.ai/) and [Tinker Cookbook](https://github.com/thinking-machines-lab/tinker-cookbook) for getting-started examples and base-model fine-tuning recipes.
 
-If you are interested in working with larger base models (e.g., Inkling 2 Small Base), please reach out to [\[email protected\]](https://thinkingmachines.ai/cdn-cgi/l/email-protection#8ee7e0e5e2e7e0e9cefae6e7e0e5e7e0e9e3efede6e7e0ebfda0efe7).
+If you are interested in working with larger base models (e.g., Inkling 2 Small Base), please reach out to [\[email protected\]](https://thinkingmachines.ai/cdn-cgi/l/email-protection#660f080d0a0f080126120e0f080d0f08010b07050e0f08031548070f).
