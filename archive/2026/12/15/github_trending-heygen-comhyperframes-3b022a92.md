@@ -3,7 +3,7 @@ title: "heygen-com/hyperframes"
 source: GitHub Trending
 url: https://github.com/heygen-com/hyperframes
 date: 2026-12-15
-published_at: 2026-12-15T21:07:51.913560+00:00
+published_at: 2026-12-15T22:42:52.106410+00:00
 tag: 工具开源
 item_id: 3b022a92a1f02253
 ---
