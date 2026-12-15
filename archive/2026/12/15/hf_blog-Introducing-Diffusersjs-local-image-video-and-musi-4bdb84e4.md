@@ -15,7 +15,7 @@ item_id: 4bdb84e48388baaf
 
 [Update on GitHub](https://github.com/huggingface/blog/blob/main/diffusersjs.md)
 
-  [Upvote 11](https://huggingface.co/login?next=%2Fblog%2Fdiffusersjs) 
+  [Upvote 14](https://huggingface.co/login?next=%2Fblog%2Fdiffusersjs) 
 
 ![Joshua's avatar](https://cdn-avatars.huggingface.co/v1/production/uploads/61b253b7ac5ecaae3d1efe0c/hwiQ0uvz3t-L5a-NtBIO6.png) 
 
